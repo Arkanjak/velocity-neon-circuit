@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #070b18; color: #dbe7ff; font-family: "Segoe UI", Arial, sans-serif; }
+.wrap { width: 1280px; margin: 0 auto; }
+canvas { display: block; width: 1280px; height: 720px; background: #0a2e1f; }
+.help { margin: 8px 4px; font-size: 15px; color: #9fb6dd; text-align: center; }
