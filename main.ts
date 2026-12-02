@@ -19,8 +19,6 @@ try {
     game_path_max_bytes: 1000,
   });
   writeFileSync(join(out, 'dossier.json'), dossier);
-  const summary = 'Racing game dossier ready.';
-  console.log(summary);
 } catch (err) {
   if (err instanceof DossierError) {
     console.error(err.message);
